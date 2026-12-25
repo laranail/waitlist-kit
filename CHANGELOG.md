@@ -6,11 +6,14 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.1] - 2027-01-05
 
 ### Changed
 
+- The package's author address is now the community inbox, `opensource@simtabi.com`.
 - The migration creates its tables only when they are missing, so running it twice, or on a database that
   already has them, is safe. File names are unchanged, so nothing runs again.
+
 ## [0.1.0] - 2026-11-12
 
 ### Added
